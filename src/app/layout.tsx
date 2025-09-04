@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
 import "./globals.css";
+import SiteFooter from "@/components/template/site-footer/content";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -21,7 +22,10 @@ export default function RootLayout({
       <body
         className={`${dmSans.className} antialiased`}
       >
+        <div className="flex-1">
         {children}
+        </div>
+        <SiteFooter />
       </body>
     </html>
   );
